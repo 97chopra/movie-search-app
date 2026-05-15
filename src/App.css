@@ -14,7 +14,6 @@ body {
   min-height: 100vh;
 }
 
-/* NAVBAR */
 nav {
   display: flex;
   justify-content: space-between;
@@ -33,7 +32,26 @@ nav h1 {
   font-weight: 600;
 }
 
-/* HERO */
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.nav-btn:hover {
+  color: #fff;
+}
+
+.nav-btn.active {
+  color: #E24B4A;
+  border-bottom: 2px solid #E24B4A;
+}
+
 .hero {
   text-align: center;
   padding: 60px 20px 40px;
@@ -52,7 +70,6 @@ nav h1 {
   font-size: 16px;
 }
 
-/* SEARCH BAR */
 .search-bar {
   display: flex;
   gap: 10px;
@@ -90,7 +107,50 @@ nav h1 {
   background: #c73835;
 }
 
-/* MOVIE GRID */
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 40px;
+  background: #12121a;
+  border-bottom: 0.5px solid #222;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  color: #888;
+  font-size: 13px;
+  min-width: 50px;
+}
+
+.filter-chip {
+  background: #1a1a2e;
+  border: 0.5px solid #333;
+  border-radius: 20px;
+  padding: 5px 14px;
+  color: #aaa;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-chip:hover {
+  border-color: #E24B4A;
+  color: #E24B4A;
+}
+
+.filter-chip.active {
+  background: #E24B4A22;
+  border-color: #E24B4A;
+  color: #E24B4A;
+}
+
 .movie-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -98,7 +158,6 @@ nav h1 {
   padding: 40px;
 }
 
-/* MOVIE CARD */
 .movie-card {
   background: #1a1a1f;
   border-radius: 10px;
@@ -147,7 +206,6 @@ nav h1 {
   font-size: 13px;
 }
 
-/* FAVOURITE BUTTON */
 .fav-btn {
   width: 100%;
   padding: 8px;
@@ -171,7 +229,6 @@ nav h1 {
   color: #E24B4A;
 }
 
-/* STATUS MESSAGES */
 .status {
   text-align: center;
   padding: 60px 20px;
