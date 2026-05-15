@@ -1,70 +1,78 @@
-# Getting Started with Create React App
+# 🎬 MovieX - Movie Search App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern movie discovery app built with React and the TMDB API. Search for movies, filter by genre and year, and save your favourites.
 
-## Available Scripts
+## 🚀 Live Demo
+Coming soon...
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+- 🔍 Search movies by title
+- 🎭 Filter by genre (Action, Comedy, Drama, Sci-Fi and more)
+- 📅 Filter by release year
+- ❤️ Save and manage favourite movies
+- 📱 Responsive design
+- 🎨 Modern dark UI inspired by Netflix
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React** - Frontend framework
+- **React Hooks** - useState, useEffect for state management
+- **TMDB API** - Movie data and posters
+- **CSS3** - Custom styling with dark theme
+- **Git & GitHub** - Version control
 
-### `npm test`
+## 🔧 Installation & Setup
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Clone the repository
+```bash
+git clone https://github.com/your-username/movie-search-app.git
+```
 
-### `npm run build`
+2. Navigate into the project
+```bash
+cd movie-search-app
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. Install dependencies
+```bash
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+4. Create a `.env` file in the root folder
+REACT_APP_TMDB_KEY=your_tmdb_api_key_here
+5. Get your free API key from [TMDB](https://www.themoviedb.org/settings/api)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+6. Start the development server
+```bash
+npm start
+```
 
-### `npm run eject`
+## 📁 Project Structure
+src/
+├── components/
+│   ├── SearchBar.jsx
+│   ├── MovieCard.jsx
+│   ├── MovieGrid.jsx
+│   └── Filters.jsx
+├── pages/
+│   └── Favourites.jsx
+├── hooks/
+│   └── useMovies.js
+├── App.js
+└── App.css
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🌟 What I Learned
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Building reusable React components
+- Consuming REST APIs with fetch and async/await
+- Managing global state with React hooks
+- Custom hook creation (useMovies)
+- Responsive CSS grid layouts
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📬 Contact
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+**Aarti** - Final Year Student, Software Programming & Data Science AI
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+If you like this project, give it a star on GitHub!
