@@ -21,8 +21,17 @@ function App() {
 
   return (
     <div className="app">
-      <h1>🎬 MovieX</h1>
-      <SearchBar onSearch={handleSearch} />
+      <nav>
+        <h1>🎬 MovieX</h1>
+        <span style={{ color: '#E24B4A' }}>
+          ❤️ Favourites ({favourites.length})
+        </span>
+      </nav>
+      <div className="hero">
+        <h2>Find Your Next Favourite Movie</h2>
+        <p>Search millions of movies and save your favourites</p>
+        <SearchBar onSearch={handleSearch} />
+      </div>
       <MovieGrid
         query={query}
         favourites={favourites}
@@ -32,4 +41,4 @@ function App() {
   );
 }
 
-export default App;
+export default App; 
