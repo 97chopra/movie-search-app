@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
 import SearchBar from './components/SearchBar';
 import MovieGrid from './components/MovieGrid';
+import Filters from './components/Filters';
 import './App.css';
 
 function App() {
   const [query, setQuery] = useState('');
   const [favourites, setFavourites] = useState([]);
+  const [selectedGenre, setSelectedGenre] = useState(null);
+  const [selectedYear, setSelectedYear] = useState(null);
 
   const handleSearch = (searchTerm) => {
     setQuery(searchTerm);
@@ -32,13 +35,21 @@ function App() {
         <p>Search millions of movies and save your favourites</p>
         <SearchBar onSearch={handleSearch} />
       </div>
+      <Filters
+        selectedGenre={selectedGenre}
+        selectedYear={selectedYear}
+        onGenreChange={setSelectedGenre}
+        onYearChange={setSelectedYear}
+      />
       <MovieGrid
         query={query}
         favourites={favourites}
         onFavourite={handleFavourite}
+        selectedGenre={selectedGenre}
+        selectedYear={selectedYear}
       />
     </div>
   );
 }
 
-export default App; 
+export default App;
